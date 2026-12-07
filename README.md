@@ -1,1 +1,0 @@
-# aplikacja_gr1
